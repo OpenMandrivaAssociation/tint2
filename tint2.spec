@@ -4,7 +4,7 @@ Version: 17.1.3
 Release: 5
 License: GPLv2
 Group: Graphical desktop/Other
-Url: https://code.google.com/p/tint2/
+Url: https://gitlab.com/nick87720z/tint2
 #Source0: http://tint2.googlecode.com/files/%{name}-%{version}.tar.bz2
 # New source
 Source0:  https://www.opencode.net/nick87720z/tint2/-/archive/%{version}/tint2-%{version}.tar.bz2
